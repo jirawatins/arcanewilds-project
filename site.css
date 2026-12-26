@@ -107,7 +107,10 @@ tbody th a{text-decoration:none;font-weight:700}
 html[data-lang=th] .who .ep{font-style:normal}
 .who .lead{font-size:1.12rem;max-width:62ch}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.5rem,4vw,3.5rem)}
-.grid .drops,.grid .rel{grid-column:1/-1}
+.grid .drops,.grid .rel,.grid .tame{grid-column:1/-1}
+.tame .facts{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem clamp(1.5rem,4vw,3.5rem)}
+.tameall dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem clamp(1.5rem,4vw,3rem)}
+.tameall dt{font-weight:700}.tameall dd{margin:.15rem 0 0;color:var(--mute);max-width:52ch}
 .stats{display:grid;gap:.55rem;margin:0 0 1.6rem}
 .stat{display:grid;grid-template-columns:9.5rem 1fr;align-items:center;gap:.8rem}
 .stat dt{color:var(--mute)}
