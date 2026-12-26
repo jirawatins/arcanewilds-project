@@ -101,6 +101,9 @@ tbody th a{text-decoration:none;font-weight:700}
 .tabs{display:flex;flex-wrap:wrap;gap:.3rem;padding:.7rem}
 .tabs button{font:600 .95rem var(--sans);color:var(--mute);background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--el);color:var(--ink);border-color:var(--el)}
+.voice{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;padding:.1rem .7rem 1rem}.voice b{font:600 .95rem var(--sans);color:var(--mute);margin-right:.3rem}
+.voice button{font:500 .95rem var(--sans);color:var(--bone);background:var(--panel);border:1px solid transparent;border-radius:6px;padding:.3rem .8rem;cursor:pointer}
+.voice button:hover{border-color:var(--line)}.voice button[aria-pressed=true]{background:var(--el);color:var(--ink)}
 .who .id{color:var(--mute);margin:0 0 .4rem;display:flex;gap:.6rem;align-items:center}
 .who h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;margin-bottom:.15em;color:var(--el)}
 .who .ep{font:italic 500 1.3rem var(--serif);margin:0 0 .9rem}
@@ -116,8 +119,8 @@ html[data-lang=th] .who .ep{font-style:normal}
 .stat dt{color:var(--mute)}
 .stat dd{margin:0;display:flex;align-items:center;gap:.7rem}
 .stat b{min-width:3.2rem;text-align:right;font-variant-numeric:tabular-nums}
-.stat span{flex:1;height:8px;background:var(--panel);border-radius:4px;position:relative;overflow:hidden}
-.stat span::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--p) * 100%);background:var(--el);border-radius:4px}
+.stat dd>span{flex:1;height:8px;background:var(--panel);border-radius:4px;position:relative;overflow:hidden}
+.stat dd>span::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--p) * 100%);background:var(--el);border-radius:4px}
 .skill{font-size:1.45rem;color:var(--el);margin-top:.4rem}
 .skill small{display:block;font:500 .9rem var(--sans);color:var(--mute);margin-top:.2rem}
 .atk{padding-left:1.1rem;color:var(--mute)}.atk b{color:var(--bone)}
