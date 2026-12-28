@@ -133,7 +133,8 @@ html[data-lang=th] .who .ep{font-style:normal}
 .facts dd{margin:.1rem 0 0}
 .drops ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
 .drops li{display:flex;gap:.8rem;align-items:center;background:var(--panel);border-radius:8px;padding:.6rem .8rem}
-.drops img{image-rendering:pixelated;width:32px;height:32px}
+.drops img{image-rendering:pixelated;width:64px;height:64px;flex:none}
+.drops h3{margin:1.4rem 0 .6rem}
 .noicon{width:32px;height:32px;border-radius:6px;background:var(--line);flex:none}
 .drops small{display:block;color:var(--mute)}
 .rel ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
