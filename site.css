@@ -137,6 +137,10 @@ html[data-lang=th] .who .ep{font-style:normal}
 .drops h3{margin:1.4rem 0 .6rem}
 .noicon{width:32px;height:32px;border-radius:6px;background:var(--line);flex:none}
 .drops small{display:block;color:var(--mute)}
+.drops li.wep{grid-column:1/-1;align-items:flex-start}
+.drops small.ab{color:inherit;margin-top:.3rem}
+.drops small.ab i{font-style:normal;font-weight:700;margin-right:.3rem}
+.drops .cap>span{margin-right:.4rem}
 .rel ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
 .rel a{display:flex;gap:.8rem;align-items:center;text-decoration:none}
 .rel img{width:120px;border-radius:8px;background:var(--stage)}
