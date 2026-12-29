@@ -266,6 +266,7 @@ code{font-size:.95em;background:var(--card);padding:.1em .4em;overflow-wrap:anyw
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 1.6rem}
 .tip{background:var(--card);padding:1.1rem 1.3rem 1.2rem;margin-top:1.6rem}.tip h3{margin-top:0}
 .facts{display:grid;gap:1.1rem}.facts dt{color:var(--mute);font-size:.97rem}
+.tale{margin:2rem 0 1rem}
 .tame .facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.3rem 2.5rem}
 .tame .cap,.drops .cap{margin-top:1.2rem}
 .drops ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.8rem}
