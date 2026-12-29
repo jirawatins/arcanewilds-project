@@ -4,7 +4,7 @@ function speak(l) {
   root.dataset.lang = root.lang = l;
   document.querySelectorAll('[data-en]').forEach(x => { if (x.placeholder !== undefined && x.tagName === 'INPUT') x.placeholder = x.dataset[l]; else x.textContent = x.dataset[l] });
 }
-speak(store.get('aw-lang') || (navigator.language.startsWith('th') ? 'th' : 'en'));
+speak(store.get('aw-lang') || 'en');                                      // English unless the visitor chose Thai with the button
 
 /* counters: https://abacus.jasoncameron.dev (free, no account). A local preview only reads and never counts. */
 const API = 'https://abacus.jasoncameron.dev', SPACE = 'arcanewilds-project', live = location.protocol === 'https:';
