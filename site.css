@@ -205,7 +205,7 @@ tbody th a{font-weight:700;text-decoration:none}tbody th a:hover{text-decoration
 .shelf .clutch img{width:100%;image-rendering:auto}.shelf .clutch a:hover img{filter:brightness(1.1)}
 .open{padding-bottom:clamp(2rem,4vw,3rem)}
 .taiga+.edge,.seam+.edge{margin-top:-2px}
-main>.top{height:48px;background-repeat:repeat-x}
+main>.strip{height:48px;background-repeat:repeat-x}
 .seam .wrap{grid-template-columns:20rem minmax(0,1fr)}.seam .wrap>header{top:5rem}
 .tree{width:100%;max-width:18rem;height:auto;margin-top:1.4rem}
 .blocks{display:grid;gap:clamp(2rem,4vw,3.4rem)}
